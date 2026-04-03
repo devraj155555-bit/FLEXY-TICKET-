@@ -1,0 +1,22 @@
+{
+  "1466088238447067267": {
+    "channel_id": 1466088238447067267,
+    "channel_name": "ticket-claim-abhinav_godd",
+    "type": "claim",
+    "creator_id": 1388762997937274932,
+    "creator_name": "abhinav_godd",
+    "guild_id": 1449805671452381345,
+    "created_at": "2026-01-28T15:11:15.583831",
+    "claimed": false
+  },
+  "1488802877345497138": {
+    "channel_id": 1488802877345497138,
+    "channel_name": "ticket-008",
+    "type": "support",
+    "creator_id": 1452686180247408693,
+    "creator_name": "spiderman.seller",
+    "guild_id": 1483450085764239372,
+    "created_at": "2026-04-01T07:31:07.738620",
+    "claimed": false
+  }
+}
